@@ -1,0 +1,31 @@
+Прогон 1 | 24.11.2026 12:51:19 +02:00
+> npx playwright test
+
+Running 8 tests using 1 worker
+
+  ok 1 tests\checkout.spec.js:6:3 › К1. Заказ без промокода — итог 1 580 ₽ (695ms)
+  ok 2 tests\checkout.spec.js:6:3 › К2. Заказ KEDR10 — итог 1 422 ₽ (356ms)
+  ok 3 tests\checkout.spec.js:6:3 › К3. Заказ KEDR15 — итог 1 343 ₽ (348ms)
+  ok 4 tests\checkout.spec.js:22:1 › К4. Адрес без @ блокирует оформление заказа (369ms)
+  ok 5 tests\checkout.spec.js:33:1 › К5. Имя из одного символа отклоняется, из двух принимается (410ms)
+  ok 6 tests\vvsu.spec.js:6:1 › В1. Поиск оставляет только программы по запросу (4.6s)
+  ok 7 tests\vvsu.spec.js:18:1 › В2. Поиск без совпадений заменяет карточки сообщением (2.7s)
+  ok 8 tests\vvsu.spec.js:29:1 › В3. В ответе про ЕГЭ есть подсказка и ссылка на программы (1.0s)
+
+  8 passed (16.6s)
+
+Прогон 2 | 24.11.2026 12:51:38 +02:00
+> npx playwright test
+
+Running 8 tests using 1 worker
+
+  ok 1 tests\checkout.spec.js:6:3 › К1. Заказ без промокода — итог 1 580 ₽ (379ms)
+  ok 2 tests\checkout.spec.js:6:3 › К2. Заказ KEDR10 — итог 1 422 ₽ (336ms)
+  ok 3 tests\checkout.spec.js:6:3 › К3. Заказ KEDR15 — итог 1 343 ₽ (306ms)
+  ok 4 tests\checkout.spec.js:22:1 › К4. Адрес без @ блокирует оформление заказа (289ms)
+  ok 5 tests\checkout.spec.js:33:1 › К5. Имя из одного символа отклоняется, из двух принимается (356ms)
+  ok 6 tests\vvsu.spec.js:6:1 › В1. Поиск оставляет только программы по запросу (1.9s)
+  ok 7 tests\vvsu.spec.js:18:1 › В2. Поиск без совпадений заменяет карточки сообщением (2.4s)
+  ok 8 tests\vvsu.spec.js:29:1 › В3. В ответе про ЕГЭ есть подсказка и ссылка на программы (1.2s)
+
+  8 passed (7.9s)

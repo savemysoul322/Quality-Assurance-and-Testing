@@ -1,0 +1,31 @@
+* { box-sizing: border-box }
+body { margin: 0; background: #f4f4ee; color: #173d35; font: 16px/1.45 "Segoe UI", Arial, sans-serif }
+main { width: min(940px, 94%); margin: 4vh auto }
+header, dl div { display: flex; justify-content: space-between; align-items: center }
+header { padding: 0 0 22px; font-size: 19px }
+header span { font-size: 13px; padding: 5px 12px; border: 1px solid #9faea3; border-radius: 20px }
+form { display: grid; grid-template-columns: 1.2fr 1fr; background: white; border-radius: 20px; overflow: hidden; box-shadow: 0 6px 40px #18342b0b }
+section, aside { padding: clamp(22px, 4vw, 42px) }
+aside { background: #e4eee6 }
+h1, h2, h3, p, dd { margin: 0 }
+h1 { font-size: clamp(24px, 3vw, 32px); line-height: 1.2 }
+h2 { font-size: 23px }
+p, small { display: block; color: #48635e; margin-top: 6px; font-size: 14px }
+label { display: block; font-size: 15px; font-weight: 600; margin: 21px 0 6px }
+input, select, button { width: 100%; padding: 12px; border: 1px solid #acbfb7; border-radius: 9px; font: inherit; background: white; color: inherit }
+button { color: white; background: #155346; font-weight: 600; border: 0; cursor: pointer }
+button:hover { background: #0e4137 }
+:focus-visible { outline: 3px solid #459680; outline-offset: 2px }
+.cover { display: grid; place-items: center; margin: 16px 0; height: 145px; background: #c9ded1; border-radius: 12px }
+.cover div { transform: rotate(-10deg); background: #ffce65; border-left: 6px solid #ce8b28; padding: 12px 10px; font: bold 15px/1 Arial; box-shadow: 2px 3px #fff8df, 5px 9px 12px #203b3226; border-radius: 2px 6px 6px 2px }
+.cover span { display: block; margin-top: 34px; font-size: 9px }
+dl div { margin: 5px 0; font-variant-numeric: tabular-nums }
+.total { font-weight: 700; font-size: 21px; border-top: 1px solid #b5cabe; padding-top: 10px; margin-top: 12px }
+#error, #result { margin-top: 12px; font-weight: 600 }
+#error { color: #9c2f19 }
+[aria-invalid="true"] { border-color: #9c2f19 }
+@media (max-width: 700px) {
+  form { grid-template-columns: 1fr }
+  header { font-size: 16px; gap: 8px }
+  header span { text-align: center }
+}

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Кедр Маркет · Учебный заказ</title>
+  <link rel="stylesheet" href="checkout.css">
+  <script src="checkout.js" defer></script>
+</head>
+<body>
+  <main>
+    <header><strong>Кедр Маркет</strong><span>Учебная форма</span></header>
+    <form novalidate autocomplete="off">
+      <section>
+        <h1>Оформление заказа</h1>
+        <p>Форма работает локально. Данные не отправляются, оплата не требуется.</p>
+        <label for="name">Имя</label>
+        <input id="name" required minlength="2" placeholder="Например, Ян">
+        <label for="email">Электронная почта</label>
+        <input id="email" type="email" required placeholder="student@example.org">
+        <label for="city">Город</label>
+        <input id="city" required placeholder="Например, Пермь">
+        <label for="delivery">Способ получения</label>
+        <select id="delivery">
+          <option value="pickup">Самовывоз</option>
+          <option value="courier">Курьер</option>
+        </select>
+        <label for="promo">Промокод</label>
+        <input id="promo" aria-describedby="hint" placeholder="Введите код">
+        <small id="hint">KEDR10 даёт скидку 10%, KEDR15 — 15%.</small>
+      </section>
+      <aside>
+        <h2>Ваш заказ</h2>
+        <div class="cover" aria-hidden="true"><div>Мой<br>семестр<span>01 / 02</span></div></div>
+        <h3>Планер «Мой семестр»</h3>
+        <p>А5 · 160 страниц · 1 шт.</p>
+        <dl>
+          <div><dt>Товар</dt><dd id="price"></dd></div>
+          <div><dt>Доставка</dt><dd>Бесплатно</dd></div>
+          <div><dt>Скидка</dt><dd data-testid="saving"></dd></div>
+          <div class="total"><dt>Итого</dt><dd data-testid="total"></dd></div>
+        </dl>
+        <button type="submit">Оформить заказ</button>
+        <div role="alert" id="error"></div>
+        <div role="status" id="result"></div>
+      </aside>
+    </form>
+  </main>
+</body>
+</html>

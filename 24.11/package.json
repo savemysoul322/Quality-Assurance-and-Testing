@@ -1,0 +1,15 @@
+{
+  "name": "vvsu-playwright-homework",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Практика 24.11 — сайт ВВГУ и учебная форма заказа",
+  "scripts": {
+    "test": "playwright test",
+    "test:vvsu": "playwright test vvsu.spec.js",
+    "test:demo": "playwright test checkout.spec.js",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.1"
+  }
+}

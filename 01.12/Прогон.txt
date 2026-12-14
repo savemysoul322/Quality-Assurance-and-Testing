@@ -1,0 +1,15 @@
+01.12.2026 04:14:14 +02:00
+> npx playwright test
+
+Running 8 tests using 1 worker
+
+  ok 1 tests\checkout.spec.js:6:3 › К1. Заказ без промокода — итог 1 580 ₽ (416ms)
+  ok 2 tests\checkout.spec.js:6:3 › К2. Заказ KEDR10 — итог 1 422 ₽ (329ms)
+  ok 3 tests\checkout.spec.js:6:3 › К3. Заказ KEDR15 — итог 1 343 ₽ (324ms)
+  ok 4 tests\checkout.spec.js:22:1 › К4. Адрес без @ блокирует оформление заказа (328ms)
+  ok 5 tests\checkout.spec.js:33:1 › К5. Имя из одного символа отклоняется, из двух принимается (364ms)
+  ok 6 tests\vvsu.spec.js:6:1 › В1. Поиск оставляет только программы по запросу (1.9s)
+  ok 7 tests\vvsu.spec.js:18:1 › В2. Поиск без совпадений заменяет карточки сообщением (2.4s)
+  ok 8 tests\vvsu.spec.js:29:1 › В3. В ответе про ЕГЭ есть подсказка и ссылка на программы (927ms)
+
+  8 passed (7.8s)

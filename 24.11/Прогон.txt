@@ -14,7 +14,7 @@ Running 8 tests using 1 worker
 
   8 passed (16.6s)
 
-Прогон 2 | 24.11.2026 12:51:38 +02:00
+Прогон 2 | 24.11.2026 12:52:38 +02:00
 > npx playwright test
 
 Running 8 tests using 1 worker
